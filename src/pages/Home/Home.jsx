@@ -27,8 +27,7 @@ export default function Home() {
 
             <main className={styles.container}>
                 {cards.map((card) => (
-                    /* 2. Uso do componente Card refatorado */
-                    <Card key={card.id} card={card} />
+                    <Card key={card.id} imagem={card.imagem} nome={card.nome} descricao={card.descricao} campeao={card.campeao} />
                 ))}
             </main>
         </>
